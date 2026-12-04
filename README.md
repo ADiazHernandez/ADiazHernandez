@@ -1,22 +1,34 @@
 
 # Hi there! 👋
 
-**Computer Science Student | Aspiring Software Developer**
+**Computer Science and Cybersecurity Student | Aspiring Software Developer**
 
 🎓 University of Wisconsin–Platteville
 
 ## About Me
 
-I'm a Computer Science student with an emphasis in Artificial Intelligence. I'm passionate about software development, technology, and creating applications that solve real-world problems.
+I'm a Computer Science and Cybersecurity double major at the University of Wisconsin–Platteville, with plans to pursue a minor in Artificial Intelligence once it becomes available.
 
-I'm currently expanding my knowledge in programming, artificial intelligence, and application development through personal and academic projects.
+I'm passionate about software development, cybersecurity, and creating applications that help solve real-world problems. Through personal and academic projects, I'm continuously expanding my technical knowledge, strengthening my problem-solving skills, and exploring new technologies.
 
 ## Languages & Technologies
+
+### Programming Languages
+Languages I'm actively learning and developing proficiency in.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=lua&logoColor=white)
+
+### Development Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-335FFF?style=for-the-badge&logo=robloxstudio&logoColor=white)
+
+### Additional Technology Experience
+Technologies I've explored through AI-assisted web development projects.
 
 ## Featured Projects
 
@@ -30,8 +42,27 @@ A collaboratively developed Roblox tower defense game featuring custom gameplay 
 
 **Technologies:** Luau, Roblox Studio
 
-### 🌐 JD Property Services & Everest Hoods and Cleaning Services
-bilingual business websites designed for a commercial property maintenance company and a restaurant hood cleaning business.
+
+### 🌐 [JD Property Services](https://github.com/ADiazHernandez/JDPS)
+
+A bilingual commercial property maintenance website developed for a real-world business.
+
+**Technologies:** HTML, CSS, JavaScript, GitHub Pages
+
+**Development Approach:** AI-assisted web development
+
+[Visit Live Website](https://jdpswisconsin.com)
+
+### 🌐 [Everest Hoods & Ducts](https://github.com/ADiazHernandez/JDHoodCleaning)
+
+A commercial kitchen exhaust cleaning website featuring bilingual support, theme switching, and dedicated service sections.
+
+**Technologies:** HTML, CSS, JavaScript
+
+**Development Approach:** AI-assisted web development
+
+[Visit Live Website](https://ehdcleaning.com)
+
 
 **Technologies:** Web Development
 
